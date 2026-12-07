@@ -65,8 +65,8 @@
 
 При распространении конструкта, цитировании материалов или упоминании проекта, пожалуйста, сохраняйте сведения об авторстве и указывайте ссылку на исходный репозиторий:
 
-**LSC Constructs — https://github.com/LSC-Architecture/info-constructs-public/ 
-Telegram: [@LSCarchbot](https://t.me/LSCarchbot)
+**LSC Constructs** — https://github.com/LSC-Architecture/info-constructs-public/ 
+**Telegram:** [@LSCarchbot](https://t.me/LSCarchbot)
 
 ## Условия использования
 
